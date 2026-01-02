@@ -1,0 +1,65 @@
+:root {
+    --bg: #886a8e;
+    --card: #a371af;
+    --accent: #350b3c;
+    --text: #f8fafc;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.card {
+    background: var(--card);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    max-width: 350px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.profile-img {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+h1 { margin: 0; font-size: 1.8rem; }
+
+.subtitle { color: var(--accent); font-weight: bold; margin-bottom: 1.5rem; }
+
+.tags { display: flex; gap: 8px; justify-content: center; margin-bottom: 2rem; flex-wrap: wrap; }
+
+.tags span {
+    background: rgba(56, 189, 248, 0.1);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    border: 1px solid var(--accent);
+}
+
+.social-links a {
+    text-decoration: none;
+    color: var(--text);
+    margin: 0 10px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-contact {
+    background: var(--accent);
+    color: var(--bg) !important;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-contact:hover { opacity: 0.8; }
